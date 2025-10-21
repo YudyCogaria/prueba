@@ -1,0 +1,38 @@
+ <div id="promo-bar" class="py-1" style="font-size:14px;">
+  <a id="promo-link" href="https://alimentosinteligentes.co/collections/kits-hongos-funcionales/products/duo-te">
+    <span id="promo-message" style="letter-spacing:1px;">
+      💚 <span style="color:red;"> HOT SALE </span>  Del 17 al 20 de octubre Compra tu Té Chai y llévate <span style="color:yellow;"> ¡GRATIS! </span> un Té Matcha.  ✨
+    </span>
+  </a>
+</div>
+
+<script>
+  const promos = [
+     {
+      text: '💚 <span style="color:red;"> HOT SALE </span>  Del 17 al 20 de octubre Compra tu Té Chai y llévate <span style="color:yellow;"> ¡GRATIS! </span> un Té Matcha.  ✨',
+      link: 'https://alimentosinteligentes.co/collections/kits-hongos-funcionales/products/duo-te'
+     },
+     {
+      text: '💚 <span style="color:red;"> HOT SALE </span>  Del 17 al 20 de octubre Compra tu Cordyceps en cápsulas y llévate <span style="color:yellow;"> ¡GRATIS! </span> un Chaga en cápsulas. ✨',
+      link: 'https://alimentosinteligentes.co/collections/kits-hongos-funcionales/products/duo-capsulas'
+     },
+    {
+      text: '🚚 <span style="color:yellow;">ENVÍO GRATIS</span> por compras mayores a 200.000 pesos ¡Aprovecha ya! 🍄',
+      link: 'https://alimentosinteligentes.co/collections/capsulas'
+    },
+    {
+      text: '💬 <span style="color:yellow;">¿Tienes dudas del producto ideal para ti?</span> ¡Asesórate con Jenny Aquí!',
+      link: 'https://api.whatsapp.com/send?phone=573022759444&text=%C2%A1%F0%9F%A4%8DHola%20Alimentos%20Inteligentes%20%2C%20quiero%20recibir%20asesor%C3%ADa%21'
+    }
+  ];
+
+  const messageEl = document.getElementById('promo-message');
+  const linkEl = document.getElementById('promo-link');
+
+  let index = 0;
+  setInterval(() => {
+    index = (index + 1) % promos.length;
+    messageEl.innerHTML = promos[index].text;
+    linkEl.href = promos[index].link;
+  }, 5000);
+</script>
